@@ -1,0 +1,22 @@
+body {
+  font-family: 'Georgia', serif;
+}
+
+h1, h2, h3 {
+  color: #1a1a2e;
+}
+
+.navbar {
+  background-color: #1a1a2e !important;
+}
+
+.navbar-brand, .nav-link {
+  color: #cfb53b !important;
+}
+
+blockquote {
+  border-left: 4px solid #cfb53b;
+  padding-left: 1rem;
+  color: #555;
+  font-style: italic;
+}
