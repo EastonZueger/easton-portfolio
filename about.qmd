@@ -1,0 +1,27 @@
+---
+title: "About Me"
+---
+
+## Easton Zueger
+
+I'm a cadet at the United States Military Academy at West Point, pursuing a degree in **Economics with a Finance depth** alongside a **Cyber Engineering sequence**. This interdisciplinary path reflects my belief that the most important problems at the intersection of national security and technology require fluency in both domains.
+
+## Athletics
+
+I compete in **Division I hockey** at West Point and currently serve as **co-captain** of the team. Hockey has taught me more about leadership, accountability, and resilience than almost anything else. Being a captain at the D1 level means being responsible not just for your own performance, but for the culture and readiness of those around you.
+
+## Academics
+
+| Area | Focus |
+|------|-------|
+| Major | Economics |
+| Depth | Finance |
+| Sequence | Cyber Engineering |
+| Institution | United States Military Academy, West Point |
+
+## Skills & Interests
+
+- Financial analysis and economic modeling  
+- Cybersecurity fundamentals and network systems  
+- Leadership and team dynamics  
+- Strategic thinking and decision-making under pressure
